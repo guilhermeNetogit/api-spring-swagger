@@ -1,0 +1,117 @@
+# =====================================
+# Eclipse / IDE específicos
+# =====================================
+.metadata/
+.recommenders/
+bin/
+*.launch
+*.log
+*.prefs
+.classpath
+.project
+.settings/
+
+# =====================================
+# Java compilados e artefatos
+# =====================================
+*.class
+*.jar
+*.war
+*.ear
+*.sar
+
+# =====================================
+# Build tools (Maven / Gradle / etc)
+# =====================================
+target/
+build/
+out/
+.gradle/
+gradle/
+gradle-app-tasks/
+*.gradle.kts.cache
+
+# =====================================
+# Arquivos temporários e de sistema
+# =====================================
+*.tmp
+*.bak
+*.swp
+*~
+.DS_Store
+Thumbs.db
+ehthumbs.db
+desktop.ini
+
+# =====================================
+# Logs e relatórios
+# =====================================
+*.log
+logs/
+log/
+
+# =====================================
+# Outros comuns em projetos Java
+# =====================================
+.classpath.generated
+.project.generated
+dependency-reduced-pom.xml   # Maven shade plugin
+release.properties           # Maven release plugin
+pom.xml.releaseBackup
+pom.xml.tag
+*.releaseBackup
+.mvn/
+mvnw
+mvnw.cmd
+gradlew
+gradlew.bat
+gradle-wrapper.jar
+!gradle/wrapper/gradle-wrapper.jar
+!**/src/main/**/build/
+!**/src/test/**/build/
+HELP.md
+
+# =====================================
+# Bancos de dados locais / testes
+# =====================================
+*.h2.db
+*.mv.db
+*.trace.db
+*.sql
+db/
+db.properties
+data/
+
+# =====================================
+# STS
+# =====================================
+.apt_generated
+.factorypath
+.springBeans
+.sts4-cache
+!**/src/main/**/bin/
+!**/src/test/**/bin/
+
+# =====================================
+# IntelliJ IDEA
+#======================================
+.idea
+*.iws
+*.iml
+*.ipr
+!**/src/main/**/out/
+!**/src/test/**/out/
+
+#======================================
+# NetBeans
+#======================================
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+#======================================
+# VS Code
+#======================================
+.vscode/
