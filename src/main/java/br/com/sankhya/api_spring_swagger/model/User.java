@@ -18,7 +18,7 @@ public class User {
 	
 	public User() {}
 	
-	public User(int codusu, String nomeusu, String senha, String cnpj_cpf, String telefone, LocalDate dtnasc) {
+	public User(Integer codusu, String nomeusu, String senha, String cnpj_cpf, String telefone, LocalDate dtnasc) {
 		this.codusu = codusu;
 		this.nomeusu = nomeusu;
 		this.senha = senha;
