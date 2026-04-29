@@ -27,6 +27,7 @@ public class UserRepository {
     	if (usuario.getCodusu() == null) {
 			throw new BusinessException("Para atualizar um cadastro, é necessário informar o cód. do usuário.");
 		}
+		this.finById(usuario.getCodusu());
 		validarCampos(usuario);
         System.out.println("UPDATE - Aplicando alterações no usuário " + usuario.getCodusu());
     }
@@ -62,7 +63,6 @@ public class UserRepository {
         return listAll().stream()
         		.filter(user -> user.getCodusu().equals(codusu))
         		.findFirst()
-        		.orElseThrow(() -> new BusinessException("Usuário cód. %d não localizado", codusu))
-        		;
+        		.orElseThrow(() -> new BusinessException(String.format("Usuário cód. %d não localizado", codusu)));
     }
 }
